@@ -1,0 +1,48 @@
+# Weihnachtsseite LBHB – weihnachten.lukasbischof.eu
+# Datenschutz: keine Cookies, keine Tracker, keine externen Schriften.
+# Eine Verbindung zu YouTube entsteht erst, wenn jemand ein Video startet.
+
+Options -Indexes
+DirectoryIndex index.html
+
+# ---------- Immer HTTPS ----------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# ---------- Sicherheits- und Datenschutz-Header ----------
+<IfModule mod_headers.c>
+  # Nur Inhalte von diesem Server; Videos nur von youtube-nocookie.com
+  Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src data:; frame-src https://www.youtube-nocookie.com; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  # Erst aktivieren, wenn HTTPS sicher läuft (dann Kommentarzeichen entfernen):
+  # Header always set Strict-Transport-Security "max-age=31536000"
+  Header unset X-Powered-By
+  # Sicherheitshalber: dieser Server setzt keine Cookies
+  Header always unset Set-Cookie
+</IfModule>
+
+# ---------- Zwischenspeichern ----------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 hour"
+  ExpiresByType application/javascript "access plus 0 seconds"
+  ExpiresByType text/javascript "access plus 0 seconds"
+  ExpiresByType image/jpeg "access plus 7 days"
+</IfModule>
+
+# ---------- Komprimierung ----------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript
+</IfModule>
+
+AddDefaultCharset utf-8
+AddCharset utf-8 .js .css
