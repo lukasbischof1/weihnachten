@@ -255,3 +255,14 @@ h1 span { display: block; margin-top: .9rem; font-size: clamp(1.1rem, 1.2vw + .7
 .fuss-einstellungen:hover { color: var(--orange); }
 .einwilligung-ok { font-family: inherit; }
 @media (max-width: 560px) { .yt-banner { padding: .9rem 1rem; } .yt-banner p { margin-bottom: .6rem; } .yt-banner-knoepfe { gap: .4rem; } .yt-banner .btn { padding: .55rem 1rem; } }
+
+/* ---------- Datenschutzseite ---------- */
+.recht-kopf { background: var(--navy); padding: 1rem 0; }
+.recht-kopf a { color: var(--weiss); font-size: .9rem; }
+.recht-kopf a:hover { color: var(--kerze); }
+.recht { max-width: 820px; padding-top: 2.5rem; padding-bottom: 3.5rem; }
+.recht h1 { color: var(--navy); font-weight: 700; font-size: 2rem; line-height: 1.25; margin: 0 0 .25rem; }
+.recht h2 { color: var(--navy); font-size: 1.2rem; line-height: 1.35; margin: 2.25rem 0 .5rem; }
+.recht-stand { color: var(--text-leise); font-size: .9rem; margin: 0 0 1.5rem; }
+.recht ul { padding-left: 1.25rem; }
+.recht li { margin-bottom: .35rem; }

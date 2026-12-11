@@ -97,7 +97,7 @@
      Die Entscheidung (ja/nein) wird im Browser (localStorage) gespeichert, damit der
      Hinweis nicht bei jedem Besuch erscheint. Das ist für die Einwilligungsverwaltung
      technisch erforderlich (§ 25 Abs. 2 TDDDG). Es werden keine Cookies gesetzt. */
-  var DS_URL = "https://www.lukasbischof.eu/datenschutz";
+  var DS_URL = "datenschutz.html";
   var SPEICHER = "lbhb-weihnachten-youtube";
   function gespeichert() { try { return localStorage.getItem(SPEICHER); } catch (e) { return null; } }
   function speichern(w) { try { localStorage.setItem(SPEICHER, w); } catch (e) {} }
