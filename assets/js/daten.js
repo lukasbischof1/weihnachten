@@ -21,7 +21,7 @@ window.WEIHNACHTEN = {
     name: "Dr. Lukas Bischof",
     rolle: "Gründer und Geschäftsführer",
     foto: "assets/img/team/lukas-bischof.jpg",
-    youtubeId: "JCSLvS6b4ss"
+    youtubeId: "xskOTJPkfag"
   },
 
   // Videogrüße der Trainer:innen (Reihenfolge = Reihenfolge auf der Seite)
