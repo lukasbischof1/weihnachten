@@ -39,12 +39,6 @@ window.WEIHNACHTEN = {
       youtubeId: "eb5NSuh1z0s"
     },
     {
-      name: "Dr. Lukas Heierle",
-      themen: "Projekt- und Changemanagement, hybride Zusammenarbeit",
-      foto: "assets/img/team/lukas-heierle.jpg",
-      youtubeId: "" // Video fehlt noch
-    },
-    {
       name: "Patricia Meyer",
       themen: "Projektmanagement, Selbstmanagement, interkulturelle Kompetenz",
       foto: "assets/img/team/patricia-meyer.jpg",
